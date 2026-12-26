@@ -1,7 +1,7 @@
 # Hi there, I'm Dũng 👋
 A passionate Software Engineer and also a "languages" lover
 - Tech Stack: Java, Python
-- Languages: Vietnamese, English, 日本語 (Japanese)
+- Languages: Vietnamese, English, 日本語
 - 🌱 I’m currently learning Golang with GORM, gin for APIs.
   
 ### 📫 Connect with Me
